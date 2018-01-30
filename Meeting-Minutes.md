@@ -1,3 +1,12 @@
+Meeting Recap Week 1 recap :
+
+GitHub Introduction / Setting everything
+Introduction to possible IDE and other Dev Environment Tools for the project
+Introduction to Project template : https://code.tutsplus.com/tutorials/how-to-create-a-phpmysql-powered-forum-from-scratch--net-10188
+Introduction to project idea : https://www.youtube.com/watch?v=d7OoKJur84o&ab_channel=zapingosays Code Envato Tuts+ How to Create a PHP/MySQL Powered Forum From Scratch In this tutorial, we're going to build a PHP/MySQL powered forum from scratch. This tutorial is perfect for getting used to basic PHP and database usage. If you need extra help with this or any... YouTubezapingosays How to Use Yik Yak App
+
+
+
 Meeting Date: Jan-25-2018
 Time: 9 am to 10.30 am
 Location: Webster Library
