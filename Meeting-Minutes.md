@@ -60,3 +60,10 @@ All team members are requested to search for an open source code which allows us
 Something which is similar to our requirements. This will save us a lot of effort and we need not reinvent the wheel.
 
 Next meeting date: 26-Jan-2018
+*************************
+26-Jan Meeting
+Assigned page outline task to members, meet with TA to go over requirements, scheduled next work meeting on 29th of Jan
+
+*************************
+29-Jan Meeting
+ Minute meeting (tl;dr): Going over the different pages of the website and trying to identify the features we wanted to create in order to come up with issues in the near future Also talks of assigning stories (navbar, dashboard page, question page, profile page, topic page, sign up page, etc.) to people and then seeing which parts need extra help from specific people
