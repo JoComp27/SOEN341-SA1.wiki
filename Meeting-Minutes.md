@@ -67,3 +67,38 @@ Assigned page outline task to members, meet with TA to go over requirements, sch
 *************************
 29-Jan Meeting
  Minute meeting (tl;dr): Going over the different pages of the website and trying to identify the features we wanted to create in order to come up with issues in the near future Also talks of assigning stories (navbar, dashboard page, question page, profile page, topic page, sign up page, etc.) to people and then seeing which parts need extra help from specific people
+
+************************
+2-Feb Meeting
+
+************************
+
+9-Feb Meeting
+Showed the Website after first-half of Sprint 2 : 
+- Creating questions
+- Creating Answers
+- Accepting/Declining Answers (FE only)
+- Dashboard - Display Questions
+
+Talk about what everyone should do : 
+- Add Tags for user stories
+- Finalize the Story points for stories
+- Separate stories into tasks and assign them accordingly.
+- Make Meeting minutes
+- Set up GitHub Project
+
+Started to make Sprint 3 Stories : 
+- User page
+- Notifications
+- Edit Q&A
+- Delete Q&A
+- Search Questions
+- Tags (Categories) (sorting by <-)
+- Setting up Q tabs
+- Forget Password(Email) (Sprint 4?)
+
+****************************************
+
+16-Feb Meeting
+
+****************************************
