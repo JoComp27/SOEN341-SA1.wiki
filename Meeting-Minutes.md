@@ -71,6 +71,11 @@ Assigned page outline task to members, meet with TA to go over requirements, sch
 ************************
 2-Feb Meeting
 
+- Merged some changes from different team members
+- Grouped team members in to pairs or sub-teams
+ - Assigned different tasks to sub-teams
+- Decided on next meeting date
+
 ************************
 
 9-Feb Meeting
@@ -84,7 +89,7 @@ Talk about what everyone should do :
 - Add Tags for user stories
 - Finalize the Story points for stories
 - Separate stories into tasks and assign them accordingly.
-- Make Meeting minutes
+- Enter Meeting minutes
 - Set up GitHub Project
 
 Started to make Sprint 3 Stories : 
@@ -96,6 +101,16 @@ Started to make Sprint 3 Stories :
 - Tags (Categories) (sorting by <-)
 - Setting up Q tabs
 - Forget Password(Email) (Sprint 4?)
+
+***********************
+Meeting Date: Feb-11-2018
+Time: 9 am to 9.30 am
+Location: Online (Slack + Hangout)
+
+- Quick updates by each team member
+- Reassigned some work to members having some bandwidth
+- Update: Sprint 2 tasks are almost complete, some minor changes remain
+
 
 ****************************************
 
