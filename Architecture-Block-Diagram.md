@@ -1,1 +1,1 @@
-See readme section for diagram
+![](https://github.com/JoComp27/SOEN341-SA1/blob/master/architecture_diagram.png)
