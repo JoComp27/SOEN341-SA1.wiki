@@ -164,3 +164,28 @@ Participant: Entire team
 
 6) Add your tasks in the issue section of Github, similarly to Sprint 2. (edited)
 
+****************************************
+5th March Meeting minutes
+Time: Entire day
+Location: Online (Slack + Hangout)
+Participant: 6/8 of the team
+
+Assigned high priority tasks to team members
+
+High priority tasks that we'll need to do by the end of this print:
+
+*#1 - 0.5 points:* Create testing/validation (see Jonathan's link). 2-4 people should be working on this. 
+@Sumit Bharti, since you finished your user story, would you be available to work on this? 
+@Jonathan Cournoyer, would you mind continuing your work on composer and adding some tests?
+I will also be work on this.
+
+*#2 - 0.5 points:* Planning for next sprint. Please add your user story ideas at the end of the google doc (link below)
+
+*#3- 0.5 points:* Acceptance test. All members, please add your acceptance test to the google doc below. Use this format: https://en.wikipedia.org/wiki/Acceptance_test%E2%80%93driven_development
+ 
+*#4- 0.5 points:* Architecture block diagram. I'll be working on this.
+
+*#5- 0.5 points:* Coding style enforced. Please make sure that the following criteria are meet in your current user story code. 
+For HTML: https://marcobiedermann.github.io/html-style-guide/
+For PHP: https://github.com/jupeter/clean-code-php
+Additionally, 1-2 people needs go over the code and make sure past code respect these guidelines.
