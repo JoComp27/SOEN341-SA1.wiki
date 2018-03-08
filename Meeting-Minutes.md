@@ -189,3 +189,6 @@ I will also be work on this.
 For HTML: https://marcobiedermann.github.io/html-style-guide/
 For PHP: https://github.com/jupeter/clean-code-php
 Additionally, 1-2 people needs go over the code and make sure past code respect these guidelines.
+
+*************************************************************
+Next scheduled meeting 9th of March after meeting with TA 
