@@ -127,6 +127,40 @@ Attendance: All team
 Time: 9 am to 9.30 am
 Location: Online (Slack + Hangout)
 
-- Quick updates by each team member
-- Assign in depth tasks for each user stories
-- Assign priority to user stories
+- Quick updates by each team member: Wrapping up unfinished tasks for sprint 2 (i.e. travis and accepting/refusing answers)
+- Assign in depth tasks for each user stories: see issues, user stories for specific details
+- Assign priority to each user stories
+
+****************************************
+26-Feb Meeting minute 
+Time: Entire day
+Location: Online (Slack + Hangout)
+Participant: 6/8 of the team
+
+Slack Scrum meeting
+
+- Round of table where each team made discussed what they have done, will do and tasks dependencies 
+- Updates on project progression
+- User story: 1,3,5 in progress. Other user starting pending start.
+
+Meeting is available on wiki-> slack scrum meeting
+
+****************************************
+2nd-March Meeting minute 
+Time: 12:30 pm - 1pm
+Location: JSMB
+Participant: Entire team
+
+2 For sprint 3 (deadline Wednesday 7th of March), every team members are responsible for the following:
+1) Implement user stories acceptance test for tasks they have worked on: https://docs.google.com/document/d/1Am6W38YTZPNZs9ym6QkgbT-exL8RtoOapZFo_rFJ3Zg/edit?usp=sharing
+
+2) Add continuous integration test for each every commit. @Jonathan Cournoyer will provide a tutorial on how to add test soon.
+
+3) Reference tasks on every commit log.
+
+4) Coding style enforcement: Add a descriptive comment in the top section of codes written.
+
+5) Attend next SLACK meeting on Monday the 5th of March where we will discuss planning for next sprint.
+
+6) Add your tasks in the issue section of Github, similarly to Sprint 2. (edited)
+
