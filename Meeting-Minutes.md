@@ -116,7 +116,17 @@ Location: Online (Slack + Hangout)
 
 16-Feb Meeting
 Time: After TA meeting
+Location: JSM Room
+Attendance: All team 
 
 - Devided tasks for each member for new sprint
 - Discussed user story points, velocity
 ****************************************
+19-Feb Meeting (Spring Break)
+
+Time: 9 am to 9.30 am
+Location: Online (Slack + Hangout)
+
+- Quick updates by each team member
+- Assign in depth tasks for each user stories
+- Assign priority to user stories
