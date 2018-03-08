@@ -115,5 +115,8 @@ Location: Online (Slack + Hangout)
 ****************************************
 
 16-Feb Meeting
+Time: After TA meeting
 
+- Devided tasks for each member for new sprint
+- Discussed user story points, velocity
 ****************************************
