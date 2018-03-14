@@ -192,3 +192,8 @@ Additionally, 1-2 people needs go over the code and make sure past code respect 
 
 *************************************************************
 Next scheduled meeting 9th of March after meeting with TA 
+
+- Assigned Tasks to all members
+- Discussed fixes for old task from acceptance test results
+- Allocated story points to some user stories
+- All members present
