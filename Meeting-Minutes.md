@@ -191,9 +191,56 @@ For PHP: https://github.com/jupeter/clean-code-php
 Additionally, 1-2 people needs go over the code and make sure past code respect these guidelines.
 
 *************************************************************
-Next scheduled meeting 9th of March after meeting with TA 
+Meeting of the 9th of March after tutorial with TA 
 
-- Assigned Tasks to all members
-- Discussed fixes for old task from acceptance test results
+- Assigned Tasks to all members (Refer to the user stories)
+- Discussed fixes for old task from acceptance test results 
+This refers to User story 4.8 including things such as security for resetting a password, proper up-voting numbers, etc
 - Allocated story points to some user stories
-- All members present
+Discussions on how many people on which user stories based on story points. 
+- All members present (YAY)
+
+**************************************************************
+12th March Meeting minutes Time: Slack Hangout-All day
+
+-Discussed whether the user stories were too big on their own, will modify in the future is proven true
+
+-Discussed User Story 4.4 Sumit needs general help with how to approach the problem. Ming and Jessica agree to help once they have enough time
+
+-Discussed the pseudo-code for Eric's user story about following users
+
+-Discussed the notifications for questions when following: should it be on all the answers? comments?
+
+-Discussed the user-page: Fix the bugs, add a picture(imported? generated? icons?)
+
+-Discussed Moderator story: combine with captcha/anti-spam, delete blab, and user types either 0 or 1
+
+***************************************************************
+16th March Meeting minutes Time: After tutorial
+
+-Discussed sprint3 grade (No more missing references, make corrections in formatting, overall review)
+
+-Discussed the upcoming report and sprint4
+Making sure to add the task risks, hours, etc
+Did we do enough? So far we always do
+Make sure to have meetings and take notes (Hard to remember what was discussed)
+Change the names of our files for more appropriate ones
+Fix the separate folders problem, AWS does not like separate folders...
+
+-Update on the user-story 4.8 tasks (coming along)
+-Try finding a URL Okapi.ca or other with hackathon things
+-Discussed US 4.7 -> settings
+Settings for the user including email visibility, anonymous status, generate which questions to see on sign in
+
+-Filled in others on what they missed during Wednesday lecture
+
+*******************************************************************
+19th March Meeting minutes Time: Hangout - All Day
+
+-Security Questions fixed for resetting password
+-Still needing help for rich text editor user story (Seem to be proven difficult)
+-Discussed if changes with the workloads were needed
+-General update of peoples progress
+US 4.7 has been started, merge request for 4.8 task 5 has be given
+
+More to come...
