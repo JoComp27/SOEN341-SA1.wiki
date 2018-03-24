@@ -247,5 +247,6 @@ US 4.7 has been started, merge request for 4.8 task 5 has be given
 23rd March Meeting
 - Planned for release, final project documentation and presentation
 - Retrospection on sprint 4: final fixes and patches. Recommendations on new style guidelines. 
+- Last modifications before merging styling refactoring patch. 
 
 More to come...
