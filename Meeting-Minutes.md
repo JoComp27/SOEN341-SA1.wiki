@@ -243,4 +243,8 @@ Settings for the user including email visibility, anonymous status, generate whi
 -General update of peoples progress
 US 4.7 has been started, merge request for 4.8 task 5 has be given
 
+*******************************************************************
+23rd March Meeting
+- Planned for release, final project documentation and presentation
+
 More to come...
