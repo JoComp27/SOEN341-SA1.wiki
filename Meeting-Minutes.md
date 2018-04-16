@@ -249,4 +249,7 @@ US 4.7 has been started, merge request for 4.8 task 5 has be given
 - Retrospection on sprint 4: final fixes and patches. Recommendations on new style guidelines. 
 - Last modifications before merging styling refactoring patch. 
 
-More to come...
+Multiple meetings post-sprint 4 for presentation and report
+- Present to every optional tutorial session
+- Scrum meeting to distribute tasks every tuesday of the week
+- Meeting on 4/16/2018 to practice for presentation
